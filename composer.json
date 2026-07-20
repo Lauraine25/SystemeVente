@@ -1,0 +1,13 @@
+{
+    "name": "vente/commercial-system",
+    "description": "Système de gestion commerciale",
+    "type": "project",
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+    "psr-4": {
+        "App\\": "app/"
+    }
+}
+}
